@@ -2,6 +2,8 @@
 
 A real-time 3D view of the Earth showing satellites, aircraft and ships, with satellite pass predictions, switchable optics and a command line that accepts typed or spoken instructions.
 
+**Live site:** https://gods-eye-view-zp59.onrender.com/ (free hosting: the first visit after a quiet period can take about a minute)
+
 ![The globe at night over Asia, with satellites, aircraft and shipping lanes, in snapshot mode](docs/gods-eye-view.jpg)
 
 ## What it does
