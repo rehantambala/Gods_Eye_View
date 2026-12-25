@@ -2,6 +2,8 @@
 
 A real-time 3D view of the Earth showing satellites, aircraft and ships, with satellite pass predictions, switchable optics and a command line that accepts typed or spoken instructions.
 
+![The globe at night over Asia, with satellites, aircraft and shipping lanes, in snapshot mode](docs/gods-eye-view.jpg)
+
 ## What it does
 
 - **Satellites.** Orbital elements from CelesTrak are propagated in the browser with SGP4 (`satellite.js`). Satellites inside Earth's shadow are drawn dimmer than sunlit ones. Selecting a satellite draws its orbit as a fading trail, its ground track and the footprint from which it is visible above 10° of elevation, with altitude over one orbit.
@@ -131,3 +133,7 @@ data/       live providers, embedded packs, generated traffic
 ## Data sources and terms
 
 Vessel data for the Baltic: Source: Fintraffic / digitraffic.fi, licence CC 4.0 BY. CelesTrak, the OpenSky Network, adsb.lol, aisstream.io and Fintraffic each publish terms of use and rate limits; check them before a public deployment. Positions are for visualisation only and must not be used for navigation. Land and borders: Natural Earth via `world-atlas` (public domain). Airports, airlines and routes: OpenFlights (Open Database Licence). Satellite elements: CelesTrak via public mirrors; metadata from SATCAT. Photographs and summaries: Wikipedia and Wikimedia Commons, under their individual licences; each card links to its article. Earth imagery: NASA Blue Marble and Black Marble (public domain), with water, relief and cloud maps as packaged in the three-globe project (MIT); see `src/textures/README.txt`. The 8K set in `public/textures` is built from NASA originals by `tools/build-textures.py`.
+
+## Licence
+
+The source code is released under the [MIT Licence](LICENSE). Data, imagery and fonts keep the terms of their sources, listed above.
